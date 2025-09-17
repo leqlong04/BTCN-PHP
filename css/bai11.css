@@ -1,0 +1,22 @@
+.auth11 { max-width: 980px; margin: 0 auto; }
+.auth11 .social-login { display:block; }
+.auth11 .fb-bar { background:#e0e4ea; border:1px solid #c9cdd3; height:44px; border-radius:4px; display:flex; align-items:center; justify-content:center; font-weight:700; color:#254077; width: 100%; }
+.auth11 .fb-bar .icon { width: 20px; height:20px; background:#3b5998; color:#fff; border-radius:3px; display:inline-flex; align-items:center; justify-content:center; margin-right:10px; font-size:14px; }
+
+.auth11 .forms-grid { display:grid; grid-template-columns: 420px 480px; gap: 60px; margin-top: 24px; }
+.auth11 h3.section-title { margin: 16px 0; font-size: 22px; }
+
+.auth11 .input-group { margin: 12px 0; }
+.auth11 .input-group label { display:block; margin-bottom:6px; font-weight:600; }
+.auth11 .input-group input, .auth11 .input-group select { width:100%; padding:8px; border:1px solid #cfcfcf; border-radius:3px; }
+
+.auth11 .checkbox-row { margin: 10px 0 16px; }
+.auth11 .checkbox-row label { font-weight: normal; }
+
+.auth11 .btn-gray { background:#e6e6e6; color:#333; border:1px solid #cfcfcf; padding:6px 14px; border-radius:3px; cursor:pointer; }
+.auth11 .btn-gray:disabled { opacity:0.7; cursor:default; }
+
+.auth11 .company-heading { margin-top: 12px; font-size:20px; font-weight:700; }
+.auth11 .muted { color:#777; font-size:13px; margin:6px 0 10px; }
+.auth11 .row-2 { display:grid; grid-template-columns: 140px 1fr; gap: 14px; }
+
